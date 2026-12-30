@@ -3,6 +3,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="{{ if .IsHome }}Hugo Penedones — Machine Learning engineer and researcher. Co-founder of inductiva.ai, early AlphaFold team member at Google DeepMind. Talks, publications, blog and open-source projects.{{ else if .Description }}{{ .Description }}{{ else }}{{ .Title }} — Hugo Penedones{{ end }}">
   <link rel="icon" href="/favicon.ico">
+  <link rel="canonical" href="{{ .Permalink }}">
 
   <!-- Open Graph meta tags (used by LinkedIn, Twitter, etc.) -->
   <meta property="og:title" content="{{ if .IsHome }}Hugo Penedones{{ else }}{{ .Title }}{{ end }}">
